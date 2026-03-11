@@ -6,21 +6,28 @@ import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import About from './components/About.jsx'
 import Projects from './components/Projects.jsx'
-import Love from './components/love.jsx'
+import Resume from './components/Resume.jsx'
+import Contact from './components/Contact.jsx'
+import Footer from './components/Footer.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <div className="App">
-        <Header />
+        <Header/>
         <Hero />
         <About />
         <Projects/>
-        <Love/>
-        
+        <Resume/>
+        <Contact/>
+        <Footer/>
+
+
+      
     </div>
   )
 }
 
 export default App
+

@@ -1,0 +1,47 @@
+ <Header/>
+        <Hero />
+        <About />
+        <Projects/>
+        <Resume/>
+        <Contact/>
+        <Footer/>
+
+
+        import './ClassesSection.css';
+import aboutImage from '../assets/about.png'; // ✅ About image imported
+
+// Array-ai veliya vaippathu performance-ku nallathu
+const CLASSES_DATA = [
+  { id: 1, title: "SENSORY", subtitle: "MORE STORY", image: aboutImage },
+  { id: 2, title: "PSYCHOTHERAPY", subtitle: "MORE STORY", image: aboutImage },
+  { id: 3, title: "MOTORS", subtitle: "MORE STORY", image: aboutImage },
+  { id: 4, title: "YOGA", subtitle: "MORE STORY", image: aboutImage },
+  { id: 5, title: "SPEECH", subtitle: "MORE STORY", image: aboutImage },
+  { id: 6, title: "THERAPY", subtitle: "MORE STORY", image: aboutImage },
+];
+
+export default function ClassesSection() {
+  return (
+    <section >
+      <div >
+
+        <div >
+          
+          {CLASSES_DATA.map(({ id, title, subtitle, image }) => (
+
+            <div key={id} >
+              <img src={image} alt={title}  />
+              
+              <div >
+                <p >{subtitle}</p>
+                <h3 >{title}</h3>
+              </div>
+
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+}
